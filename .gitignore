@@ -9,6 +9,9 @@ build/
 
 # Local machine configuration
 local.properties
+keystore.properties
+*.keystore
+*.jks
 
 # Generated Android artifacts
 *.apk
