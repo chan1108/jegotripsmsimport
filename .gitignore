@@ -1,0 +1,35 @@
+# Gradle build output and caches
+.gradle/
+build/
+*/build/
+
+# Android Studio / IntelliJ local project state
+.idea/
+*.iml
+
+# Local machine configuration
+local.properties
+
+# Generated Android artifacts
+*.apk
+*.ap_
+*.aab
+*.dex
+
+# Java / Kotlin compiled output
+*.class
+
+# Native build artifacts
+.cxx/
+*.so
+
+# Logs and reports generated locally
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep Gradle Wrapper files tracked for reproducible builds
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
